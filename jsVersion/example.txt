@@ -1,0 +1,8 @@
+# sample review log
+2026-02-20T10:00:00Z|alice|VIEW|DOC1|page=1
+2026-02-20T10:01:00Z|alice|TAG_ADD|DOC1|tag=CONFIDENTIAL
+2026-02-20T10:02:00Z|bob|REDACT_APPLY|DOC1|page=1;bbox=0,0,10,10
+2026-02-20T10:03:00Z|alice|EXPORT|DOC1|format=pdf
+2026-02-20T10:04:00Z|bob|REDACT_REMOVE|DOC1|page=1;bbox=0,0,10,10
+2026-02-20T10:05:00Z|alice|EXPORT|DOC1|format=pdf
+malformed line with no pipes

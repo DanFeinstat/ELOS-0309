@@ -1,0 +1,11 @@
+{
+  "name": "everlawonsite-js",
+  "version": "1.0.0",
+  "description": "onsite",
+  "main": "parseTextFile.js",
+   "type": "module",
+  "scripts": {
+    "parse": "node src/parseTextFile.js"
+  },
+  "license": "ISC"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "everlawonsite-ts",
+  "version": "1.0.0",
+  "description": "onsite",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "parse": "npx tsx src/parseTextFile.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
